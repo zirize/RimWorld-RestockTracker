@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Restock Tracker</name>
+  <author>zirize</author>
+  <packageId>zirize.RestockTracker</packageId>
+  <url>https://github.com/zirize/RimWorld-RestockTracker</url>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>bluebird.tammybee.restocknotification</li>
+  </incompatibleWith>
+  <description>Keeps track of the settlements you have traded with and when each one restocks.
+
+- Factions tab: a "Trade settlements" view lists every settlement whose trade window you have opened, with its faction, days until restock (or "restocked"), and distance. Click a row to jump to it on the world map.
+- Factions tab: a "Console calls" view shows the days until each faction can be asked again, over the comms console, for a trade caravan or an orbital trader.
+- Notice when a settlement restocks or an ally can be called again over the comms console, chosen in the mod settings: a letter, dismissed with a right-click (default), a persistent alert, or nothing.
+
+Uses the data the game already saves: works on existing saves, adds nothing to them, and can be removed at any time. Replaces Restock Notification; do not use both.</description>
+</ModMetaData>

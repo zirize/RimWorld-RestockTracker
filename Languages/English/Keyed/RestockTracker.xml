@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RestockTracker_NotifyMode>When a settlement you have traded with restocks, or an ally can be called again over the comms console:</RestockTracker_NotifyMode>
+  <RestockTracker_Mode_Alert>Alert (stays until you visit or call again)</RestockTracker_Mode_Alert>
+  <RestockTracker_Mode_Letter>Letter (right-click to dismiss)</RestockTracker_Mode_Letter>
+  <RestockTracker_Mode_Off>Nothing (list in the Factions tab only)</RestockTracker_Mode_Off>
+  <RestockTracker_AlertLabel>Restocked settlements: {0}</RestockTracker_AlertLabel>
+  <RestockTracker_AlertDesc>These settlements have new trade stock since your last visit. Click to cycle through them on the world map. Hostile factions are left out.</RestockTracker_AlertDesc>
+  <RestockTracker_LetterLabel>Restock: {0}</RestockTracker_LetterLabel>
+  <RestockTracker_LetterText>{0} ({1}) has restocked.</RestockTracker_LetterText>
+  <RestockTracker_ViewFactions>Factions</RestockTracker_ViewFactions>
+  <RestockTracker_ViewTrade>Trade settlements ({0}/{1})</RestockTracker_ViewTrade>
+  <RestockTracker_Empty>No settlement's trade window has been opened yet.</RestockTracker_Empty>
+  <RestockTracker_ColSettlement>Settlement</RestockTracker_ColSettlement>
+  <RestockTracker_ColFaction>Faction</RestockTracker_ColFaction>
+  <RestockTracker_ColStatus>Restock</RestockTracker_ColStatus>
+  <RestockTracker_ColDistance>Distance</RestockTracker_ColDistance>
+  <RestockTracker_Restocked>Restocked</RestockTracker_Restocked>
+  <RestockTracker_Tiles>{0} tiles</RestockTracker_Tiles>
+  <RestockTracker_RowTip>Click to show on the world map.</RestockTracker_RowTip>
+  <RestockTracker_ViewCalls>Console calls</RestockTracker_ViewCalls>
+  <RestockTracker_CallsEmpty>No faction can be asked for traders.</RestockTracker_CallsEmpty>
+  <RestockTracker_ColRelation>Relation</RestockTracker_ColRelation>
+  <RestockTracker_ColCaravan>Caravan</RestockTracker_ColCaravan>
+  <RestockTracker_ColOrbital>Orbital trader</RestockTracker_ColOrbital>
+  <RestockTracker_CallReady>Available now</RestockTracker_CallReady>
+  <RestockTracker_CallAlertLabel>Console calls available: {0}</RestockTracker_CallAlertLabel>
+  <RestockTracker_CallAlertDesc>The wait since your last call is over: these allies can be called again over the comms console. Click to open the console calls list.</RestockTracker_CallAlertDesc>
+  <RestockTracker_CallLetterLabel>Can call again: {0} ({1})</RestockTracker_CallLetterLabel>
+  <RestockTracker_CallLetterText>{0} can be called again over the comms console. Available: {1}.</RestockTracker_CallLetterText>
+  <RestockTracker_CallLetterCold>The temperature at your colony is currently unsuitable for their caravan, so the call has to wait until it changes.</RestockTracker_CallLetterCold>
+</LanguageData>

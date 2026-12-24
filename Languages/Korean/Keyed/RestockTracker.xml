@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RestockTracker_NotifyMode>거래한 정착지가 재입고되거나, 동맹을 통신 콘솔로 다시 부를 수 있게 되면:</RestockTracker_NotifyMode>
+  <RestockTracker_Mode_Alert>경고 (다시 방문하거나 부를 때까지 표시)</RestockTracker_Mode_Alert>
+  <RestockTracker_Mode_Letter>편지 (우클릭으로 지움)</RestockTracker_Mode_Letter>
+  <RestockTracker_Mode_Off>알리지 않음 (세력 탭 목록만)</RestockTracker_Mode_Off>
+  <RestockTracker_AlertLabel>재입고된 정착지 {0}곳</RestockTracker_AlertLabel>
+  <RestockTracker_AlertDesc>마지막 방문 이후 교역 물품이 새로 들어온 정착지입니다. 클릭하면 월드 지도에서 차례로 보여 줍니다. 적대 세력은 뺍니다.</RestockTracker_AlertDesc>
+  <RestockTracker_LetterLabel>재입고: {0}</RestockTracker_LetterLabel>
+  <RestockTracker_LetterText>{0}({1})에 물품이 재입고되었습니다.</RestockTracker_LetterText>
+  <RestockTracker_ViewFactions>세력</RestockTracker_ViewFactions>
+  <RestockTracker_ViewTrade>교역 정착지 ({0}/{1})</RestockTracker_ViewTrade>
+  <RestockTracker_Empty>아직 거래창을 연 정착지가 없습니다.</RestockTracker_Empty>
+  <RestockTracker_ColSettlement>정착지</RestockTracker_ColSettlement>
+  <RestockTracker_ColFaction>세력</RestockTracker_ColFaction>
+  <RestockTracker_ColStatus>재입고</RestockTracker_ColStatus>
+  <RestockTracker_ColDistance>거리</RestockTracker_ColDistance>
+  <RestockTracker_Restocked>재입고됨</RestockTracker_Restocked>
+  <RestockTracker_Tiles>{0}타일</RestockTracker_Tiles>
+  <RestockTracker_RowTip>클릭하면 월드 지도에서 보여 줍니다.</RestockTracker_RowTip>
+  <RestockTracker_ViewCalls>콘솔 호출</RestockTracker_ViewCalls>
+  <RestockTracker_CallsEmpty>상인을 부를 수 있는 세력이 없습니다.</RestockTracker_CallsEmpty>
+  <RestockTracker_ColRelation>관계</RestockTracker_ColRelation>
+  <RestockTracker_ColCaravan>상단</RestockTracker_ColCaravan>
+  <RestockTracker_ColOrbital>궤도 상선</RestockTracker_ColOrbital>
+  <RestockTracker_CallReady>지금 가능</RestockTracker_CallReady>
+  <RestockTracker_CallAlertLabel>콘솔 호출 가능 {0}건</RestockTracker_CallAlertLabel>
+  <RestockTracker_CallAlertDesc>마지막 호출 뒤 대기 시간이 끝나 통신 콘솔로 다시 부를 수 있는 동맹 세력입니다. 클릭하면 콘솔 호출 목록을 엽니다.</RestockTracker_CallAlertDesc>
+  <RestockTracker_CallLetterLabel>호출 가능: {0} ({1})</RestockTracker_CallLetterLabel>
+  <RestockTracker_CallLetterText>{0}에 통신 콘솔로 다시 요청할 수 있습니다. 가능한 호출: {1}.</RestockTracker_CallLetterText>
+  <RestockTracker_CallLetterCold>지금은 정착지 기온이 이 세력의 상단에 맞지 않아, 기온이 바뀌어야 부를 수 있습니다.</RestockTracker_CallLetterCold>
+</LanguageData>
